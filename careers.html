@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - Solvex Solutions LLC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><img src="1.png" width="150" alt="Solvex Solutions" /></h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="careers.html" class="nav-link active">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Career Opportunities</h1>
+            <p>Join our team and advance your IT career</p>
+        </div>
+    </section>
+
+    <!-- Career Sections -->
+    <section class="career-content">
+        <div class="container">
+            <div class="career-tabs">
+                <button class="tab-btn active" onclick="openTab(event, 'job-seekers')">For Job Seekers</button>
+                <button class="tab-btn" onclick="openTab(event, 'current-openings')">Current Openings</button>
+            </div>
+
+            <!-- Job Seekers Tab -->
+            <div id="job-seekers" class="tab-content active">
+                <h2>Advance Your IT Career with Solvex Solutions</h2>
+                <p>Whether you're a seasoned professional or just starting your IT career, we have opportunities that match your skills and aspirations. Our extensive network of client companies offers diverse roles across various industries and technologies.</p>
+
+                <div class="career-benefits">
+                    <h3>Why Work with Us?</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <i class="fas fa-briefcase"></i>
+                            <h4>Diverse Opportunities</h4>
+                            <p>Access to roles across various industries and technology stacks</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Career Growth</h4>
+                            <p>Opportunities for professional development and skill enhancement</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Personal Support</h4>
+                            <p>Dedicated recruiters who understand your career goals</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>Competitive Pay</h4>
+                            <p>Market-competitive rates and comprehensive benefits</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="submit-resume">
+                    <h3>Submit Your Resume</h3>
+                    <form class="resume-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="skills">Primary Skills</label>
+                            <textarea id="skills" name="skills" rows="3" placeholder="List your key technical skills"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="resume">Upload Resume</label>
+                            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Submit Resume</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Current Openings Tab -->
+            <div id="current-openings" class="tab-content">
+                <h2>Current Job Openings</h2>
+                <div class="job-listings">
+                    <div class="job-card">
+                        <h3>Senior Java Developer</h3>
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+                            <span><i class="fas fa-clock"></i> Full-time</span>
+                            <span><i class="fas fa-dollar-sign"></i> $90k - $120k</span>
+                        </div>
+                        <p>Looking for an experienced Java developer to join a fintech startup. Must have experience with Spring Boot, microservices, and cloud technologies.</p>
+                        <div class="job-skills">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Spring Boot</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Microservices</span>
+                        </div>
+                        <button class="btn btn-outline">Apply Now</button>
+                    </div>
+
+                    <div class="job-card">
+                        <h3>DevOps Engineer</h3>
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> New York, NY</span>
+                            <span><i class="fas fa-clock"></i> Contract</span>
+                            <span><i class="fas fa-dollar-sign"></i> $75/hour</span>
+                        </div>
+                        <p>Seeking a DevOps engineer to help modernize infrastructure and implement CI/CD pipelines for a growing e-commerce company.</p>
+                        <div class="job-skills">
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Kubernetes</span>
+                            <span class="skill-tag">Jenkins</span>
+                            <span class="skill-tag">Terraform</span>
+                        </div>
+                        <button class="btn btn-outline">Apply Now</button>
+                    </div>
+
+                    <div class="job-card">
+                        <h3>React Frontend Developer</h3>
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> San Francisco, CA</span>
+                            <span><i class="fas fa-clock"></i> Contract-to-Hire</span>
+                            <span><i class="fas fa-dollar-sign"></i> $65/hour</span>
+                        </div>
+                        <p>Join a dynamic team building next-generation web applications. Strong React skills and modern JavaScript knowledge required.</p>
+                        <div class="job-skills">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Redux</span>
+                            <span class="skill-tag">Node.js</span>
+                        </div>
+                        <button class="btn btn-outline">Apply Now</button>
+                    </div>
+
+                    <div class="job-card">
+                        <h3>Data Scientist</h3>
+                        <div class="job-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Chicago, IL</span>
+                            <span><i class="fas fa-clock"></i> Full-time</span>
+                            <span><i class="fas fa-dollar-sign"></i> $100k - $140k</span>
+                        </div>
+                        <p>Opportunity to work with large datasets and build machine learning models for a healthcare technology company.</p>
+                        <div class="job-skills">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">TensorFlow</span>
+                        </div>
+                        <button class="btn btn-outline">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Solvex Solutions LLC</h3>
+                    <p>Your trusted partner in IT staffing solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@solvexsolutions.com</p>
+                    <p><i class="fas fa-phone"></i> (303) 732-8637 </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Solvex Solutions LLC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
